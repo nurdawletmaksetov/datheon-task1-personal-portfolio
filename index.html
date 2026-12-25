@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Personal Developer Portfolio</title>
+    <link rel="stylesheet" href="styles/global.css">
+</head>
+
+<body>
+    <header class="bg-[#1B1B1B] h-[70px] text-[#9C9C9C] relative z-20">
+        <div class="container items-center h-full flex justify-between">
+            <div class="flex justify-between items-center w-full">
+                <nav>
+                    <div class="text-[14px] font-bold lg:hidden block">
+                        <img class="hamburger" src="/assets/menu.svg" alt="menu">
+                    </div>
+                    <div
+                        class="nav-links flex-col absolute left-0 top-full w-full z-[-1] bg-[#1B1B1B] pl-[15px] sm:pl-[30px] md:pl-[50px] py-[24px] text-[14px]">
+                        <ul class="flex flex-col gap-[30px]">
+                            <li class="hover:text-[#FFFFFF]"><a href="/">Home</a></li>
+                            <li class="hover:text-[#FFFFFF]"><a href="#about">About Me</a></li>
+                            <li class="hover:text-[#FFFFFF]"><a href="#skills">Skills Grid</a></li>
+                            <li class="hover:text-[#FFFFFF]"><a href="#projects">Featured Projects</a></li>
+                            <li class="hover:text-[#FFFFFF]"><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <ul class="hidden lg:flex justify-between items-center gap-[70px] text-[14px]">
+                        <li><a href="/">Home</a></li>
+                        <li><a href="#about">About Me</a></li>
+                        <li><a href="#skills">Skills Grid</a></li>
+                        <li><a href="#projects">Featured Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div>
+                    <ul class="flex justify-between items-center gap-[25px]">
+                        <li><a href="https://www.linkedin.com/" target="_blank"><img src="/assets/LinkedIn.svg"
+                                    alt="LinkedIn"></a>
+                        </li>
+                        <li><a href="https://github.com/" target="_blank"><img src="/assets/Behance.svg"
+                                    alt="Behance"></a></li>
+                        <li><a href="https://github.com/" target="_blank"><img src="/assets/Twitter.svg"
+                                    alt="Twitter"></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <script src="/js/main.js"></script>
+
+</body>
+
+</html>
