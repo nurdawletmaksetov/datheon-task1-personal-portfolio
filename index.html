@@ -10,7 +10,7 @@
 </head>
 
 <body>
-    <header class="bg-[#1B1B1B] h-[70px] text-[#9C9C9C] relative z-20">
+    <header class="sticky top-0 bg-[#1B1B1B] h-[70px] text-[#9C9C9C] relative z-20">
         <div class="container items-center h-full flex justify-between">
             <div class="flex justify-between items-center w-full">
                 <nav>
@@ -20,7 +20,7 @@
                     <div
                         class="nav-links flex-col absolute left-0 top-full w-full z-[-1] bg-[#1B1B1B] pl-[15px] sm:pl-[30px] md:pl-[50px] py-[24px] text-[14px]">
                         <ul class="flex flex-col gap-[30px]">
-                            <li class="hover:text-[#FFFFFF]"><a href="/">Home</a></li>
+                            <li class="hover:text-[#FFFFFF]"><a href="#home">Home</a></li>
                             <li class="hover:text-[#FFFFFF]"><a href="#about">About Me</a></li>
                             <li class="hover:text-[#FFFFFF]"><a href="#skills">Skills Grid</a></li>
                             <li class="hover:text-[#FFFFFF]"><a href="#projects">Featured Projects</a></li>
@@ -28,7 +28,7 @@
                         </ul>
                     </div>
                     <ul class="hidden lg:flex justify-between items-center gap-[70px] text-[14px]">
-                        <li><a href="/">Home</a></li>
+                        <li><a href="#home">Home</a></li>
                         <li><a href="#about">About Me</a></li>
                         <li><a href="#skills">Skills Grid</a></li>
                         <li><a href="#projects">Featured Projects</a></li>
@@ -50,9 +50,9 @@
         </div>
     </header>
     <main>
-        <section class="bg-[#080808]">
+        <section class="bg-[#080808]" id="about">
             <div class="container">
-                <div
+                <div id="home"
                     class="flex flex-col sm:flex-row flex-col-reverse sm:flex-col justify-between items-center gap-[10px] md:gap-[30px] pb-[10px] md:pb-[57px] pt-[30px] md:pt-[80px]">
                     <div
                         class="w-full sm:w-1/2 flex flex-col justify-center items-start text-[#FFFFFF] gap-[10px] lg:gap-[30px]">
@@ -67,12 +67,12 @@
                             Let’s get started >
                         </button>
                     </div>
-                    <div class="hidden w-full sm:w-1/2 sm:flex justify-center items-center">
+                    <div class="w-full sm:w-1/2 flex justify-center items-center">
                         <img src="/assets/man-user-circle-icon.webp" alt="Profile Picture"
                             class="rounded-full w-[200px] h-[200px] lg:w-[350px] lg:h-[350px] object-cover">
                     </div>
                 </div>
-                <div class="flex justify-start justify-center items-start flex-col gap-[20px] py-[45px]">
+                <div id="skills" class="flex justify-start justify-center items-start flex-col gap-[20px] py-[45px]">
                     <h6 class="text-[14px] text-[#FFFFFF]">Skills</h6>
                     <div class="flex gap-[10px] md:gap-[30px] justify-center items-center flex-wrap">
                         <div
@@ -99,10 +99,10 @@
                 </div>
             </div>
         </section>
-        <section>
+        <section id="about">
             <div class="container">
-                <div class="flex py-[80px] flex-col items-center justify-center">
-                    <h1 class="text-[34px] font-bold text-[#080808]">About Me</h1>
+                <div class="flex md:py-[80px] py-[30px] flex-col items-center justify-center">
+                    <h1 class="text-[24px] md:text-[34px] font-bold text-[#080808]">About Me</h1>
                     <p class="text-[16px] text-[#9C9C9C] max-w-[600px] text-center">
                         Hi, I'm Nurdawlet — a Frontend Developer & UI Designer. <br>
                         I build fast, accessible websites that turn complex problems into simple,
@@ -111,11 +111,11 @@
                     </p>
                     <div class="flex gap-[20px] mt-[30px] flex-col sm:flex-row justify-center items-center">
                         <a href="#projects"
-                            class="bg-[#62BA1B] text-[#080808] transition duration-500 w-[140px] xs:w-[160px] font-[600] flex justify-center items-center h-[60px] rounded-[4px]">
+                            class="bg-[#62BA1B] text-[#FFFFFF] transition duration-500 w-[140px] xs:w-[160px] font-[600] flex justify-center items-center h-[40px] rounded-[4px]">
                             View My Work
                         </a>
                         <a href="/assets/resume.pdf" download
-                            class="flex justify-center font-[600] items-center text-[#9C9C9C] h-[60px] border border-[#1B1B1B] rounded-[4px] w-[140px] xs:w-[160px] md:w-[180px]">
+                            class="flex justify-center font-[600] items-center text-[#9C9C9C] h-[40px] border border-[#1B1B1B] rounded-[4px] w-[140px] xs:w-[160px] md:w-[180px]">
                             Download Resume
                         </a>
                     </div>
@@ -123,17 +123,93 @@
             </div>
         </section>
 
-        <section class="bg-[#080808]">
+        <section class="bg-[#080808]" id="projects">
             <div class="container">
-                <div class="flex py-[80px] flex-col items-center justify-center">
-                    <h1 class="text-[34px] font-bold text-[#FFFFFF]">Recent Projects</h1>
-                    <div class="flex w-full gap-[30px]">
-                        
+                <div class="flex md:py-[80px] py-[30px] flex-col gap-[40px] items-center justify-center">
+                    <h1 class="text-[24px] md:text-[34px] font-bold text-[#FFFFFF]">Recent Projects</h1>
+                    <div class="flex gap-[30px] items-center justify-center grid grid-cols-1 sm:grid-cols-2">
+                        <div
+                            class="hover:transform hover:scale-105 transition duration-500 border border-[#1B1B1B] rounded-[4px] flex w-full flex-col gap-[20px] md:gap-[40px]">
+                            <img src="/assets/work1.png" alt="project1"
+                                class="w-full h-[300px] object-cover rounded-[4px]">
+                            <div
+                                class="pb-[15px] pr-[15px] pl-[15px] md:pb-[20px] md:pr-[20px] md:pl-[20px] flex flex-col gap-[20px]">
+                                <h3 class="text-[#FFFFFF] text-[20px] md:text-[24px] font-extrabold">Project 1</h3>
+                                <p class="text-[14px] text-[#9C9C9C]">
+                                    Labore et dolore magna aliqua. sed do eiusmod tempor incididunt ut labore et dolore
+                                    magna.
+                                </p>
+                                <button
+                                    class="bg-[#62BA1B] text-[#FFFFFF] transition duration-500 w-[140px] xs:w-[160px] font-[600] flex justify-center items-center h-[38px] rounded-[4px]">
+                                    Know More >
+                                </button>
+                            </div>
+                        </div>
+                        <div
+                            class="hover:transform hover:scale-105 transition duration-500 border border-[#1B1B1B] rounded-[4px] flex w-full flex-col gap-[20px] md:gap-[40px]">
+                            <img src="/assets/work2.png" alt="project2"
+                                class="w-full h-[300px] object-cover rounded-[4px]">
+                            <div
+                                class="pb-[15px] pr-[15px] pl-[15px] md:pb-[20px] md:pr-[20px] md:pl-[20px] flex flex-col gap-[20px]">
+                                <h3 class="text-[#FFFFFF] text-[20px] md:text-[24px] font-extrabold">Project 2</h3>
+                                <p class="text-[14px] text-[#9C9C9C]">
+                                    Rempor incididunt ut labore et dolore magna aliqua. sed do eiusmod tempor incididunt
+                                    u
+                                </p>
+                                <button
+                                    class="bg-[#62BA1B] text-[#FFFFFF] transition duration-500 w-[140px] xs:w-[160px] font-[600] flex justify-center items-center h-[38px] rounded-[4px]">
+                                    Know More >
+                                </button>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
+        <section id="contact">
+            <div class="container">
+                <div class="flex md:py-[80px] py-[30px] gap-[20px] flex-col items-center justify-center">
+                    <div class="flex flex-col gap-[10px] justify-center items-center">
+                        <h1 class="text-[24px] md:text-[34px] font-bold text-[#080808]">Get In Touch</h1>
+                        <p class="text-[16px] text-[#9C9C9C] max-w-[600px] text-center">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua.
+                        </p>
+                    </div>
+                    <form method="get" class="w-full flex justify-center items-center">
+                        <div class="flex flex-col w-full sm:w-[350px] gap-[20px] justify-center items-center">
+                            <div class="flex w-full flex-col gap-[5px]">
+                                <label for="name" class="text-[16px] text-[#080808] font-[600]">Name*</label>
+                                <input type="text" id="name" required name="name" placeholder="Name"
+                                    class="text-[12px] w-full h-[40px] border border-[#1B1B1B] rounded-[4px] px-[10px]">
+                            </div>
+                            <div class="flex w-full flex-col gap-[5px]">
+                                <label for="email" class="text-[16px] text-[#080808] font-[600]">Email*</label>
+                                <input type="email" required id="email" name="email" placeholder="Email"
+                                    class="text-[12px] w-full h-[40px] border border-[#1B1B1B] rounded-[4px] px-[10px]">
+                            </div>
+                            <div class="flex w-full flex-col gap-[5px]">
+                                <label for="message" class="text-[16px] text-[#080808] font-[600]">Message*</label>
+                                <textarea id="message" required name="message" placeholder="Message"
+                                    class="text-[12px] w-full h-[100px] border border-[#1B1B1B] rounded-[4px] px-[10px]"></textarea>
+                            </div>
+                            <button type="submit"
+                                class="bg-[#62BA1B] text-white transition duration-500 w-full font-[600] flex justify-center items-center h-[50px] rounded-[4px] cursor-pointer hover:bg-[#54A416]">
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
     </main>
+    <footer class="bg-[#1B1B1B] text-[#FFFFFF] py-[20px]">
+        <div class="container">
+            <p class="text-center">
+                &copy; 2026 Nurdawlet Maqsetov.
+            </p>
+        </div>
+    </footer>
 
     <script src="/js/main.js"></script>
 
